@@ -1,13 +1,14 @@
-# Aperçu Git — Dashboard & Hub Professionnel
+# VidTry & Aperçu Git — Hub & Politique de Confidentialité
 
-Bienvenue sur le dépôt **apercu**, un hub central et dashboard interactif professionnel pour le pilotage de vos projets Git et GitHub, propulsé par **Git Pilot AI**.
+Bienvenue sur le dépôt **apercu**, hébergeant l'interface de pilotage ainsi que la documentation légale et officielle du projet **VidTry**.
 
-## 🚀 Fonctionnalités
-- **Dashboard en temps réel** : Statistiques globales des repositories, commits et actions.
-- **Explorateur de Dépôts** : Suivi des projets actifs (Portfolio, Git-Pilot, etc.).
-- **Flux de Commits** : Timeline interactive des versions et commits atomiques.
-- **Terminal Git CLI Simulé** : Commandes interactives (`git status`, `git log`, `gh repo view`).
-- **GitHub Pages** : Déploiement automatique en ligne.
+## 📄 Politique de Confidentialité Officielle (VidTry)
+Consultez la politique de confidentialité complète et conforme aux normes RGPD pour le projet VidTry en ligne :
+👉 **[Politique de Confidentialité VidTry](https://nps-nelson.github.io/apercu/privacy.html)**
 
-## 🌐 En Ligne
-Consultez l'interface en direct sur [GitHub Pages](https://nps-nelson.github.io/apercu/).
+## 🚀 À propos de VidTry
+VidTry est une solution avancée de traitement, de gestion et de téléchargement multimédia sécurisée.
+
+## 🌐 Liens en Ligne (GitHub Pages)
+- **Dashboard Principal** : [https://nps-nelson.github.io/apercu/](https://nps-nelson.github.io/apercu/)
+- **Politique de Confidentialité** : [https://nps-nelson.github.io/apercu/privacy.html](https://nps-nelson.github.io/apercu/privacy.html)
