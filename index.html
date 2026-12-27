@@ -1,140 +1,742 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Politique de Confidentialité — VidTry</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-        body { font-family: 'Inter', sans-serif; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de Confidentialité — VidTry</title>
+  <meta name="description" content="Politique de confidentialité officielle de VidTry. Informations sur la collecte, le traitement, la conservation et la protection de vos données personnelles conformément au RGPD.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Politique de Confidentialité — VidTry">
+  <meta property="og:description" content="Comment VidTry collecte, utilise et protège vos données personnelles.">
+  <meta property="og:type" content="website">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface-subtle: #f9fafb;
+      --text: #111827;
+      --text-secondary: #374151;
+      --text-muted: #6b7280;
+      --border: #e5e7eb;
+      --border-strong: #d1d5db;
+      --accent: #1d4ed8;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text-secondary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      padding: 0.75rem 1rem;
+      background: var(--text);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.875rem;
+    }
+
+    .skip-link:focus {
+      left: 1rem;
+      top: 1rem;
+      z-index: 10;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header plat */
+    .site-header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-name {
+      font-size: 1.125rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-sub {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    .print-btn {
+      appearance: none;
+      background: transparent;
+      color: var(--text-secondary);
+      border: 1px solid var(--border-strong);
+      padding: 6px 12px;
+      font-family: inherit;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .print-btn:hover {
+      border-color: var(--text);
+      color: var(--text);
+    }
+
+    .print-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* Corps principal */
+    main {
+      padding: 56px 0 72px;
+    }
+
+    .doc-header {
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 36px;
+    }
+
+    .doc-eyebrow {
+      margin: 0 0 10px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(1.875rem, 4vw, 2.375rem);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      color: var(--text);
+    }
+
+    .doc-meta {
+      margin: 0 0 20px;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .doc-lead {
+      margin: 0;
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      color: var(--text-secondary);
+    }
+
+    /* Sommaire plat */
+    .toc {
+      padding-bottom: 32px;
+      margin-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .toc-title {
+      margin: 0 0 14px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .toc-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 6px 24px;
+    }
+
+    .toc-list a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.9375rem;
+      line-height: 1.5;
+      display: inline-block;
+      padding: 2px 0;
+    }
+
+    .toc-list a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .toc-num {
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+      margin-right: 6px;
+      font-size: 0.875rem;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 44px;
+      scroll-margin-top: 24px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      padding-top: 8px;
+      font-size: 1.25rem;
+      font-weight: 650;
+      line-height: 1.35;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    .sec-num {
+      color: var(--text-muted);
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      margin-right: 8px;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0 0 16px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    a:hover {
+      color: var(--text);
+    }
+
+    /* Tableaux plats */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 18px 0 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+      line-height: 1.5;
+      text-align: left;
+    }
+
+    th,
+    td {
+      padding: 12px 12px 12px 0;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border-strong);
+    }
+
+    td:last-child,
+    th:last-child {
+      padding-right: 0;
+    }
+
+    /* Note plate */
+    .callout {
+      margin: 18px 0;
+      padding: 14px 18px;
+      border-left: 3px solid var(--accent);
+      background-color: var(--surface-subtle);
+      color: var(--text-secondary);
+      font-size: 0.9375rem;
+    }
+
+    /* Bloc de contact plat */
+    .contact-list {
+      margin: 16px 0 0;
+      padding: 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 20px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9375rem;
+    }
+
+    .contact-label {
+      width: 170px;
+      flex-shrink: 0;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .contact-value {
+      color: var(--text);
+    }
+
+    /* Footer plat */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .footer-inner a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .footer-inner a:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 0 20px;
+      }
+
+      main {
+        padding: 36px 0 56px;
+      }
+
+      .contact-label {
+        width: 100%;
+      }
+
+      .toc-list {
+        grid-template-columns: 1fr;
+      }
+
+      th,
+      td {
+        padding: 10px 10px 10px 0;
+        font-size: 0.875rem;
+      }
+    }
+
+    @media print {
+      .print-btn,
+      .skip-link,
+      .back-top {
+        display: none;
+      }
+
+      body {
+        font-size: 11pt;
+        line-height: 1.5;
+        color: #000000;
+      }
+
+      .container {
+        max-width: 100%;
+        padding: 0;
+      }
+
+      main {
+        padding: 20px 0;
+      }
+
+      a {
+        color: #000000;
+        text-decoration: none;
+      }
+
+      .callout {
+        background: none;
+        border-left: 2px solid #000000;
+      }
+
+      section {
+        break-inside: avoid;
+      }
+    }
+  </style>
 </head>
-<body class="bg-gray-50 text-gray-800 antialiased min-h-screen flex flex-col justify-between">
+<body id="haut">
+  <a href="#contenu" class="skip-link">Aller au contenu principal</a>
 
-    <!-- Header -->
-    <header class="bg-white border-b border-gray-200 sticky top-0 z-50">
-        <div class="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-3">
-                <div class="w-9 h-9 rounded-lg bg-indigo-600 flex items-center justify-center text-white font-bold text-lg">V</div>
-                <span class="font-bold text-gray-900 text-lg tracking-tight">VidTry</span>
-            </div>
-            <span class="text-xs font-medium px-3 py-1 bg-indigo-50 text-indigo-700 rounded-full border border-indigo-100">Conforme RGPD</span>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#haut" class="brand">
+        <span class="brand-name">VidTry</span>
+        <span class="brand-sub">Politique de confidentialité</span>
+      </a>
+      <button type="button" class="print-btn" onclick="window.print()">Imprimer / PDF</button>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <article class="container">
+      <header class="doc-header">
+        <p class="doc-eyebrow">Information légale</p>
+        <h1>Politique de confidentialité</h1>
+        <p class="doc-meta">Dernière mise à jour : 26 décembre 2026 &middot; Version 1.0</p>
+        <p class="doc-lead">
+          La présente politique explique de manière claire et transparente comment <strong>VidTry</strong> collecte, utilise, conserve et protège vos données personnelles lorsque vous utilisez notre application, notre site web ou nos services associés, conformément au Règlement général sur la protection des données (RGPD) et aux lois applicables.
+        </p>
+      </header>
+
+      <nav class="toc" aria-label="Sommaire">
+        <p class="toc-title">Sommaire</p>
+        <ol class="toc-list">
+          <li><a href="#s1"><span class="toc-num">01</span>Préambule et champ d’application</a></li>
+          <li><a href="#s2"><span class="toc-num">02</span>Responsable du traitement</a></li>
+          <li><a href="#s3"><span class="toc-num">03</span>Données collectées</a></li>
+          <li><a href="#s4"><span class="toc-num">04</span>Finalités et bases légales</a></li>
+          <li><a href="#s5"><span class="toc-num">05</span>Liens et fichiers multimédias</a></li>
+          <li><a href="#s6"><span class="toc-num">06</span>Partage et sous-traitants</a></li>
+          <li><a href="#s7"><span class="toc-num">07</span>Transferts internationaux</a></li>
+          <li><a href="#s8"><span class="toc-num">08</span>Durées de conservation</a></li>
+          <li><a href="#s9"><span class="toc-num">09</span>Sécurité des données</a></li>
+          <li><a href="#s10"><span class="toc-num">10</span>Cookies et traceurs</a></li>
+          <li><a href="#s11"><span class="toc-num">11</span>Vos droits</a></li>
+          <li><a href="#s12"><span class="toc-num">12</span>Protection des mineurs</a></li>
+          <li><a href="#s13"><span class="toc-num">13</span>Mises à jour</a></li>
+          <li><a href="#s14"><span class="toc-num">14</span>Contact</a></li>
+        </ol>
+      </nav>
+
+      <section id="s1">
+        <h2><span class="sec-num">01</span>Préambule et champ d’application</h2>
+        <p>
+          VidTry attache une importance primordiale au respect de votre vie privée et au principe de minimisation des données : nous ne traitons que les informations strictement nécessaires au bon fonctionnement, à la sécurité et à l’amélioration du service.
+        </p>
+        <p>
+          La présente politique s’applique à l’ensemble des utilisateurs de VidTry, qu’ils accèdent au service depuis un navigateur web, une application mobile ou une interface de programmation (API). En utilisant VidTry, vous reconnaissez avoir pris connaissance de ce document.
+        </p>
+      </section>
+
+      <section id="s2">
+        <h2><span class="sec-num">02</span>Responsable du traitement</h2>
+        <p>
+          Le responsable du traitement des données personnelles collectées dans le cadre du service est l’équipe éditrice du projet <strong>VidTry</strong>.
+        </p>
+        <p>
+          Pour toute question relative au traitement de vos données ou pour exercer vos droits, vous pouvez nous écrire à : <a href="mailto:support@vidtry.app">support@vidtry.app</a>.
+        </p>
+      </section>
+
+      <section id="s3">
+        <h2><span class="sec-num">03</span>Données collectées</h2>
+        <p>
+          Selon les fonctionnalités que vous utilisez, nous sommes susceptibles de traiter les catégories de données suivantes :
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Catégorie</th>
+                <th>Exemples de données</th>
+                <th>Caractère</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Données techniques et de connexion</strong></td>
+                <td>Adresse IP, type et version du navigateur ou de l’application, système d’exploitation, horodatage, journaux d’erreurs et de sécurité.</td>
+                <td>Automatique lors de l’accès</td>
+              </tr>
+              <tr>
+                <td><strong>Données de traitement multimédia</strong></td>
+                <td>Liens (URLs) soumis, paramètres techniques de format/qualité, métadonnées transitoires de la requête.</td>
+                <td>Nécessaire à la demande</td>
+              </tr>
+              <tr>
+                <td><strong>Données de compte</strong> (le cas échéant)</td>
+                <td>Nom ou pseudonyme, adresse e-mail, identifiants d’authentification chiffrés.</td>
+                <td>Facultatif (selon usage)</td>
+              </tr>
+              <tr>
+                <td><strong>Échanges avec le support</strong></td>
+                <td>Adresse e-mail de contact, contenu de votre message, informations techniques jointes volontairement.</td>
+                <td>Volontaire</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-    </header>
+        <p>
+          VidTry ne collecte volontairement aucune donnée sensible au sens de l’article 9 du RGPD (origine raciale ou ethnique, opinions politiques, croyances religieuses, données de santé ou biométriques).
+        </p>
+      </section>
 
-    <!-- Main Content -->
-    <main class="max-w-4xl mx-auto px-6 py-12 flex-1 w-full space-y-10">
-        
-        <!-- Title Section -->
-        <div class="border-b border-gray-200 pb-8 space-y-3">
-            <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 tracking-tight">Politique de Confidentialité</h1>
-            <p class="text-gray-500 text-sm">Dernière mise à jour : 26 décembre 2026</p>
-            <p class="text-gray-600 leading-relaxed pt-2">
-                La présente Politique de Confidentialité décrit la manière dont <strong>VidTry</strong> collecte, utilise et protège vos informations lorsque vous utilisez notre service, nos applications et notre site web. Nous accordons une importance majeure à la protection de vos données personnelles et au respect de votre vie privée.
-            </p>
+      <section id="s4">
+        <h2><span class="sec-num">04</span>Finalités et bases légales</h2>
+        <p>
+          Conformément à l’article 6 du RGPD, chaque traitement repose sur une base légale déterminée :
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Finalité</th>
+                <th>Base légale</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Exécution des requêtes de traitement, de gestion et de téléchargement multimédia.</td>
+                <td>Exécution du service demandé</td>
+              </tr>
+              <tr>
+                <td>Maintenance technique, diagnostic de pannes et amélioration de la fiabilité.</td>
+                <td>Intérêt légitime</td>
+              </tr>
+              <tr>
+                <td>Prévention des abus, détection des fraudes, limitation de charge et protection de l’infrastructure.</td>
+                <td>Intérêt légitime</td>
+              </tr>
+              <tr>
+                <td>Gestion des comptes utilisateurs et réponse aux demandes d’assistance.</td>
+                <td>Exécution du service / intérêt légitime</td>
+              </tr>
+              <tr>
+                <td>Respect d’obligations légales, réglementaires ou judiciaires applicables.</td>
+                <td>Obligation légale</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
+      </section>
 
-        <!-- Sections -->
-        <div class="space-y-8 text-gray-700 leading-relaxed">
-            
-            <section class="space-y-3">
-                <h2 class="text-xl font-semibold text-gray-900 flex items-center space-x-2">
-                    <span class="text-indigo-600 font-mono text-base">01.</span>
-                    <span>Informations que nous collectons</span>
-                </h2>
-                <p>
-                    Dans le cadre de l'utilisation de VidTry, nous sommes susceptibles de collecter les catégories de données suivantes :
-                </p>
-                <ul class="list-disc pl-5 space-y-1.5 text-gray-600">
-                    <li><strong>Données de connexion et techniques :</strong> Adresse IP, type de navigateur, journaux d'accès, fuseau horaire et données de diagnostic système.</li>
-                    <li><strong>Données d'utilisation :</strong> Liens multimédias traités, requêtes techniques, historiques d'interactions et métadonnées de téléchargement.</li>
-                    <li><strong>Données de compte (le cas échéant) :</strong> Nom d'utilisateur, adresse e-mail et identifiants d'authentification sécurisés.</li>
-                </ul>
-            </section>
-
-            <section class="space-y-3">
-                <h2 class="text-xl font-semibold text-gray-900 flex items-center space-x-2">
-                    <span class="text-indigo-600 font-mono text-base">02.</span>
-                    <span>Utilisation des données</span>
-                </h2>
-                <p>
-                    Les données collectées par VidTry sont utilisées exclusivement pour les finalités suivantes :
-                </p>
-                <ul class="list-disc pl-5 space-y-1.5 text-gray-600">
-                    <li>Fournir, exploiter, maintenir et améliorer le service VidTry.</li>
-                    <li>Gérer les requêtes de téléchargement et assurer la compatibilité des flux multimédias.</li>
-                    <li>Assurer la sécurité de l'infrastructure, prévenir les abus et détecter les activités frauduleuses.</li>
-                    <li>Répondre aux demandes de support technique des utilisateurs.</li>
-                </ul>
-            </section>
-
-            <section class="space-y-3">
-                <h2 class="text-xl font-semibold text-gray-900 flex items-center space-x-2">
-                    <span class="text-indigo-600 font-mono text-base">03.</span>
-                    <span>Partage et conservation des données</span>
-                </h2>
-                <p>
-                    <strong>VidTry ne vend, n'échange ni ne loue vos informations personnelles à des tiers.</strong> Les données temporaires générées lors du traitement des flux sont purgées automatiquement de nos serveurs dans les plus brefs délais après exécution. Nous ne conservons que les informations strictement nécessaires aux exigences légales et opérationnelles.
-                </p>
-            </section>
-
-            <section class="space-y-3">
-                <h2 class="text-xl font-semibold text-gray-900 flex items-center space-x-2">
-                    <span class="text-indigo-600 font-mono text-base">04.</span>
-                    <span>Sécurité des données</span>
-                </h2>
-                <p>
-                    Nous mettons en œuvre des mesures de sécurité techniques et organisationnelles robustes (chiffrement TLS/SSL, protocoles stricts de contrôle d'accès et audits réguliers) pour protéger vos données contre tout accès non autorisé, altération, divulgation ou destruction.
-                </p>
-            </section>
-
-            <section class="space-y-3">
-                <h2 class="text-xl font-semibold text-gray-900 flex items-center space-x-2">
-                    <span class="text-indigo-600 font-mono text-base">05.</span>
-                    <span>Vos droits (RGPD)</span>
-                </h2>
-                <p>
-                    Conformément à la réglementation européenne (RGPD), vous disposez des droits suivants concernant vos données personnelles :
-                </p>
-                <ul class="list-disc pl-5 space-y-1.5 text-gray-600">
-                    <li>Droit d'accès et d'obtention d'une copie de vos données.</li>
-                    <li>Droit de rectification ou d'effacement de vos données personnelles.</li>
-                    <li>Droit d'opposition au traitement de vos données ou de limitation de celui-ci.</li>
-                </ul>
-                <p class="pt-1">
-                    Pour exercer ces droits, vous pouvez nous contacter directement à l'adresse dédiée : <a href="mailto:support@vidtry.app" class="text-indigo-600 font-medium hover:underline">support@vidtry.app</a>.
-                </p>
-            </section>
-
-            <section class="space-y-3">
-                <h2 class="text-xl font-semibold text-gray-900 flex items-center space-x-2">
-                    <span class="text-indigo-600 font-mono text-base">06.</span>
-                    <span>Mises à jour de la politique</span>
-                </h2>
-                <p>
-                    Nous nous réservons le droit de modifier cette Politique de Confidentialité à tout moment. Toute modification entrera en vigueur dès sa publication sur cette page. Nous vous invitons à consulter régulièrement cette page pour prendre connaissance des éventuelles évolutions.
-                </p>
-            </section>
-
-            <section class="space-y-3 pt-4 border-t border-gray-200">
-                <h2 class="text-xl font-semibold text-gray-900">Contact</h2>
-                <p>
-                    Pour toute question ou réclamation concernant cette politique de confidentialité, vous pouvez nous joindre à : <a href="mailto:support@vidtry.app" class="text-indigo-600 font-medium hover:underline">support@vidtry.app</a>.
-                </p>
-            </section>
-
+      <section id="s5">
+        <h2><span class="sec-num">05</span>Liens et fichiers multimédias</h2>
+        <div class="callout">
+          <strong>Principe de traitement transitoire :</strong> les URLs et flux multimédias soumis à VidTry sont traités exclusivement pour répondre à votre requête en cours. VidTry n’a pas vocation à constituer une archive permanente de vos fichiers.
         </div>
+        <p>
+          Les fichiers temporaires éventuellement créés côté serveur lors du traitement ou de la conversion sont supprimés automatiquement dès la fin de l’opération ou à l’expiration d’un court délai technique. Vous demeurez responsable des droits d’auteur et des conditions d’utilisation des contenus que vous soumettez au service.
+        </p>
+      </section>
 
-    </main>
+      <section id="s6">
+        <h2><span class="sec-num">06</span>Partage et sous-traitants</h2>
+        <p>
+          <strong>VidTry ne vend, ne loue et n’échange jamais vos données personnelles à des fins commerciales ou publicitaires.</strong>
+        </p>
+        <p>
+          L’accès à certaines données techniques peut être strictement limité aux destinataires suivants :
+        </p>
+        <ul>
+          <li><strong>Prestataires techniques et d’hébergement :</strong> hébergeurs web, services d’infrastructure cloud et réseaux de distribution de contenu (CDN) indispensables au fonctionnement du service (dont GitHub Pages pour l’hébergement de la présente documentation).</li>
+          <li><strong>Autorités compétentes :</strong> uniquement lorsque la loi, une décision judiciaire ou une obligation réglementaire l’impose de manière contraignante.</li>
+        </ul>
+      </section>
 
-    <!-- Footer -->
-    <footer class="bg-white border-t border-gray-200 py-8 mt-16 text-center text-sm text-gray-500">
-        <div class="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p>&copy; 2026 VidTry. Tous droits réservés.</p>
-            <p class="text-xs text-gray-400">Hébergé sur GitHub Pages • Interface plate & épurée</p>
+      <section id="s7">
+        <h2><span class="sec-num">07</span>Transferts internationaux</h2>
+        <p>
+          Certains prestataires techniques peuvent être situés hors de l’Espace économique européen (EEE). Lorsque de tels transferts interviennent, VidTry s’assure qu’ils sont encadrés par des garanties appropriées conformément aux articles 44 et suivants du RGPD (décision d’adéquation de la Commission européenne ou clauses contractuelles types).
+        </p>
+      </section>
+
+      <section id="s8">
+        <h2><span class="sec-num">08</span>Durées de conservation</h2>
+        <p>
+          Les données sont conservées uniquement pendant la durée nécessaire aux finalités pour lesquelles elles sont traitées :
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Type de données</th>
+                <th>Durée de conservation maximale</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Fichiers multimédias temporaires</td>
+                <td>Purge automatique immédiate ou sous quelques heures après traitement.</td>
+              </tr>
+              <tr>
+                <td>Journaux techniques et de sécurité</td>
+                <td>Jusqu’à 30 jours, sauf incident de sécurité ou obligation légale exigeant un délai supérieur.</td>
+              </tr>
+              <tr>
+                <td>Données de compte (si applicable)</td>
+                <td>Durée d’existence du compte, puis suppression dans un délai raisonnable après clôture.</td>
+              </tr>
+              <tr>
+                <td>Échanges avec le support</td>
+                <td>Jusqu’à 12 mois après la clôture de la demande.</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-    </footer>
+      </section>
 
+      <section id="s9">
+        <h2><span class="sec-num">09</span>Sécurité des données</h2>
+        <p>
+          Nous appliquons des mesures techniques et organisationnelles adaptées pour protéger vos données contre la perte, l’altération, l’accès non autorisé ou la divulgation :
+        </p>
+        <ul>
+          <li>Chiffrement des communications en transit via HTTPS (TLS).</li>
+          <li>Restriction d’accès aux systèmes et principe du moindre privilège.</li>
+          <li>Suppression régulière et automatisée des données temporaires.</li>
+          <li>Surveillance des anomalies et mises à jour régulières des composants logiciels.</li>
+        </ul>
+        <p>
+          Aucun système informatique ne pouvant garantir un risque nul, nous vous invitons à nous signaler rapidement toute vulnérabilité ou anomalie suspecte à <a href="mailto:support@vidtry.app">support@vidtry.app</a>.
+        </p>
+      </section>
+
+      <section id="s10">
+        <h2><span class="sec-num">10</span>Cookies et traceurs</h2>
+        <p>
+          La présente page d’information n’utilise <strong>aucun cookie publicitaire, traceur d’analyse ni script tiers</strong>.
+        </p>
+        <p>
+          Sur l’application ou les services VidTry, seul le stockage local strictement nécessaire au fonctionnement technique (préférences d’interface, maintien de session ou sécurité) peut être utilisé. Si des traceurs non essentiels venaient à être ajoutés ultérieurement, votre consentement préalable serait recueilli avant leur dépôt.
+        </p>
+      </section>
+
+      <section id="s11">
+        <h2><span class="sec-num">11</span>Vos droits</h2>
+        <p>
+          Conformément au RGPD (articles 15 à 22) et aux lois applicables en matière de protection des données, vous disposez des droits suivants :
+        </p>
+        <ul>
+          <li><strong>Droit d’accès :</strong> obtenir confirmation que des données vous concernant sont traitées et en demander une copie.</li>
+          <li><strong>Droit de rectification :</strong> faire corriger des informations inexactes ou incomplètes.</li>
+          <li><strong>Droit à l’effacement :</strong> demander la suppression de vos données personnelles dans les cas prévus par la loi.</li>
+          <li><strong>Droit à la limitation :</strong> demander la suspension temporaire du traitement dans certaines circonstances.</li>
+          <li><strong>Droit d’opposition :</strong> vous opposer, pour des raisons tenant à votre situation particulière, à un traitement fondé sur l’intérêt légitime.</li>
+          <li><strong>Droit à la portabilité :</strong> recevoir les données que vous nous avez fournies dans un format structuré et lisible par machine, lorsque ce droit est applicable.</li>
+        </ul>
+        <p>
+          Pour exercer l’un de ces droits, envoyez votre demande à <a href="mailto:support@vidtry.app">support@vidtry.app</a>. Une réponse vous sera apportée dans un délai maximal d’un mois (pouvant être prolongé en cas de demande complexe).
+        </p>
+        <p>
+          Si vous estimez, après nous avoir contactés, que vos droits ne sont pas respectés, vous pouvez introduire une réclamation auprès de l’autorité de contrôle compétente dans votre pays (en France, la <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">CNIL</a>).
+        </p>
+      </section>
+
+      <section id="s12">
+        <h2><span class="sec-num">12</span>Protection des mineurs</h2>
+        <p>
+          VidTry ne cible pas spécifiquement les enfants et ne collecte pas sciemment de données personnelles auprès de mineurs sans l’autorisation requise de leurs représentants légaux. Si vous pensez qu’un mineur nous a transmis des données sans consentement approprié, contactez-nous afin que nous procédions à leur suppression.
+        </p>
+      </section>
+
+      <section id="s13">
+        <h2><span class="sec-num">13</span>Mises à jour de la politique</h2>
+        <p>
+          Cette politique peut être actualisée afin de refléter les évolutions du service, de nos pratiques techniques ou des exigences légales. Toute nouvelle version sera publiée sur cette même page avec sa date de dernière mise à jour révisée.
+        </p>
+      </section>
+
+      <section id="s14">
+        <h2><span class="sec-num">14</span>Contact</h2>
+        <p>
+          Pour toute question, demande d’exercice de droits ou signalement relatif à la confidentialité des données :
+        </p>
+        <div class="contact-list">
+          <div class="contact-row">
+            <span class="contact-label">Projet / Service</span>
+            <span class="contact-value">VidTry</span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">Adresse e-mail</span>
+            <span class="contact-value"><a href="mailto:support@vidtry.app">support@vidtry.app</a></span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">Délai de réponse</span>
+            <span class="contact-value">Sous 30 jours maximum</span>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 VidTry. Tous droits réservés.</span>
+      <a href="#haut" class="back-top">Haut de page ↑</a>
+    </div>
+  </footer>
 </body>
 </html>
