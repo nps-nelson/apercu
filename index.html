@@ -9,18 +9,16 @@
   <meta property="og:title" content="Politique de Confidentialité — VidTry">
   <meta property="og:description" content="Comment VidTry collecte, utilise et protège vos données personnelles.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#111119">
   <style>
     :root {
-      --bg: #251c23;
-      --surface-subtle: #2f252d;
-      --text: #ffffff;
-      --text-secondary: #d0ced6;
-      --text-muted: #a3a1aa;
-      --border: #3d323b;
-      --border-strong: #4a4752;
-      --accent: #f4546f;
-      color-scheme: dark;
+      --bg: #ffffff;
+      --surface-subtle: #f9fafb;
+      --text: #111827;
+      --text-secondary: #374151;
+      --text-muted: #6b7280;
+      --border: #e5e7eb;
+      --border-strong: #d1d5db;
+      --accent: #1d4ed8;
     }
 
     *,
@@ -50,7 +48,7 @@
       top: 0;
       padding: 0.75rem 1rem;
       background: var(--text);
-      color: var(--bg);
+      color: #ffffff;
       text-decoration: none;
       font-size: 0.875rem;
     }
@@ -277,6 +275,42 @@
       color: var(--text);
     }
 
+    /* Tableaux plats */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 18px 0 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+      line-height: 1.5;
+      text-align: left;
+    }
+
+    th,
+    td {
+      padding: 12px 12px 12px 0;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border-strong);
+    }
+
+    td:last-child,
+    th:last-child {
+      padding-right: 0;
+    }
+
     /* Note plate */
     .callout {
       margin: 18px 0;
@@ -363,46 +397,42 @@
         font-size: 0.875rem;
       }
     }
-  
-    .site-header, .site-footer { background-color: #111119; border-color: #25233a; }
-    .toc-num, .sec-num { color: var(--accent); }
-  
-    .header-inner { align-items: center; }
-    .print-btn { white-space: nowrap; flex-shrink: 0; }
-  
-    .liste li { margin-bottom: 18px; }
-    .liste li::marker { color: var(--accent); }
-    .liste .titre { display: block; font-weight: 600; color: var(--text); }
-    .liste .note { display: block; font-size: 0.875rem; color: var(--text-muted); }
-  
-    .site-header { position: sticky; top: 0; z-index: 5; padding: 10px 0; }
-    .brand { align-items: center; gap: 12px; line-height: 1.25; }
-    .logo { flex-shrink: 0; }
-    .brand-name { display: block; font-size: 1.25rem; font-weight: 800; }
-    .brand-sub { display: block; font-size: 0.8rem; }
-    .menu { position: relative; }
-    .menu summary { list-style: none; cursor: pointer; padding: 14px 4px; }
-    .menu summary::-webkit-details-marker { display: none; }
-    .menu summary span, .menu summary span::before, .menu summary span::after { display: block; width: 26px; height: 3px; border-radius: 3px; background: var(--text); content: ""; }
-    .menu summary span::before { transform: translateY(-8px); }
-    .menu summary span::after { transform: translateY(5px); }
-    .menu nav { position: absolute; right: 0; top: 100%; width: 220px; padding: 8px; background: var(--surface-subtle); border: 1px solid var(--border); border-radius: 12px; }
-    .menu nav a, .menu .print-btn { display: block; width: 100%; padding: 10px 12px; border: 0; text-align: left; font-size: 0.95rem; color: var(--text); text-decoration: none; }
-    section, .toc { scroll-margin-top: 80px; }
-    .site-footer { text-align: center; padding: 36px 0; }
-    .footer-brand { font-size: 1.25rem; font-weight: 800; color: var(--text); }
-    .footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; margin: 20px 0; padding: 14px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-    .footer-nav a { color: var(--text-secondary); text-decoration: none; }
-  
-    @page { margin: 0; background: #251c23; }
+
     @media print {
-      html { -webkit-print-color-adjust: exact; print-color-adjust: exact; background: var(--bg); }
-      body { font-size: 11pt; line-height: 1.5; }
-      .print-btn, .skip-link, .back-top, .menu, .footer-nav { display: none; }
-      .site-header { position: static; }
-      .container { max-width: 100%; padding: 0 14mm; }
-      main { padding: 8mm 0; }
-      section { break-inside: avoid; margin-bottom: 0; padding-top: 8mm; }
+      .print-btn,
+      .skip-link,
+      .back-top {
+        display: none;
+      }
+
+      body {
+        font-size: 11pt;
+        line-height: 1.5;
+        color: #000000;
+      }
+
+      .container {
+        max-width: 100%;
+        padding: 0;
+      }
+
+      main {
+        padding: 20px 0;
+      }
+
+      a {
+        color: #000000;
+        text-decoration: none;
+      }
+
+      .callout {
+        background: none;
+        border-left: 2px solid #000000;
+      }
+
+      section {
+        break-inside: avoid;
+      }
     }
   </style>
 </head>
@@ -412,13 +442,10 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#haut" class="brand">
-        <svg class="logo" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#e83a5c"/><stop offset="1" stop-color="#f08b68"/></linearGradient></defs><rect width="40" height="40" rx="12" fill="url(#g)"/><path d="M15 11l15 9-15 9z" fill="#fff"/></svg>
-        <span><span class="brand-name">VidTry</span><span class="brand-sub">Confidentialité</span></span>
+        <span class="brand-name">VidTry</span>
+        <span class="brand-sub">Politique de confidentialité</span>
       </a>
-      <details class="menu">
-        <summary aria-label="Menu"><span></span></summary>
-        <nav><a href="#sommaire">Sommaire</a><a href="#s11">Vos droits</a><a href="#s14">Contact</a><button type="button" class="print-btn" onclick="window.print()">Imprimer / PDF</button></nav>
-      </details>
+      <button type="button" class="print-btn" onclick="window.print()">Imprimer / PDF</button>
     </div>
   </header>
 
@@ -427,13 +454,13 @@
       <header class="doc-header">
         <p class="doc-eyebrow">Information légale</p>
         <h1>Politique de confidentialité</h1>
-        <p class="doc-meta">Dernière mise à jour : 27 décembre 2026 &middot; Version 1.1</p>
+        <p class="doc-meta">Dernière mise à jour : 26 décembre 2026 &middot; Version 1.0</p>
         <p class="doc-lead">
           La présente politique explique de manière claire et transparente comment <strong>VidTry</strong> collecte, utilise, conserve et protège vos données personnelles lorsque vous utilisez notre application, notre site web ou nos services associés, conformément au Règlement général sur la protection des données (RGPD) et aux lois applicables.
         </p>
       </header>
 
-      <nav class="toc" id="sommaire" aria-label="Sommaire">
+      <nav class="toc" aria-label="Sommaire">
         <p class="toc-title">Sommaire</p>
         <ol class="toc-list">
           <li><a href="#s1"><span class="toc-num">01</span>Préambule et champ d’application</a></li>
@@ -466,10 +493,10 @@
       <section id="s2">
         <h2><span class="sec-num">02</span>Responsable du traitement</h2>
         <p>
-          Le responsable du traitement des données personnelles collectées dans le cadre du service est <strong>NPS.NELSON</strong>, éditeur du service <strong>VidTry</strong>.
+          Le responsable du traitement des données personnelles collectées dans le cadre du service est l’équipe éditrice du projet <strong>VidTry</strong>.
         </p>
         <p>
-          Pour toute question relative au traitement de vos données ou pour exercer vos droits, vous pouvez nous écrire à : <a href="mailto:nelsonpataule11@gmail.com">nelsonpataule11@gmail.com</a>.
+          Pour toute question relative au traitement de vos données ou pour exercer vos droits, vous pouvez nous écrire à : <a href="mailto:support@vidtry.app">support@vidtry.app</a>.
         </p>
       </section>
 
@@ -478,15 +505,39 @@
         <p>
           Selon les fonctionnalités que vous utilisez, nous sommes susceptibles de traiter les catégories de données suivantes :
         </p>
-        <ul class="liste">
-          <li><span class="titre"><strong>Données techniques et de connexion</strong></span>Adresse IP, type et version du navigateur ou de l’application, système d’exploitation, horodatage, journaux d’erreurs et de sécurité.<span class="note">Caractère : Automatique lors de l’accès</span></li>
-          <li><span class="titre"><strong>Données de traitement multimédia</strong></span>Liens (URLs) soumis, paramètres techniques de format/qualité, métadonnées transitoires de la requête.<span class="note">Caractère : Nécessaire à la demande</span></li>
-          <li><span class="titre"><strong>Données de compte</strong> (le cas échéant)</span>Nom ou pseudonyme, adresse e-mail, identifiants d’authentification chiffrés.<span class="note">Caractère : Facultatif (selon usage)</span></li>
-          <li><span class="titre"><strong>Échanges avec le support</strong></span>Adresse e-mail de contact, contenu de votre message, informations techniques jointes volontairement.<span class="note">Caractère : Volontaire</span></li>
-        </ul>
-        <p>
-          Les données techniques et les liens soumis sont nécessaires au service : sans eux, votre demande ne peut pas être traitée. Les données de compte et les messages au support sont facultatifs.
-        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Catégorie</th>
+                <th>Exemples de données</th>
+                <th>Caractère</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Données techniques et de connexion</strong></td>
+                <td>Adresse IP, type et version du navigateur ou de l’application, système d’exploitation, horodatage, journaux d’erreurs et de sécurité.</td>
+                <td>Automatique lors de l’accès</td>
+              </tr>
+              <tr>
+                <td><strong>Données de traitement multimédia</strong></td>
+                <td>Liens (URLs) soumis, paramètres techniques de format/qualité, métadonnées transitoires de la requête.</td>
+                <td>Nécessaire à la demande</td>
+              </tr>
+              <tr>
+                <td><strong>Données de compte</strong> (le cas échéant)</td>
+                <td>Nom ou pseudonyme, adresse e-mail, identifiants d’authentification chiffrés.</td>
+                <td>Facultatif (selon usage)</td>
+              </tr>
+              <tr>
+                <td><strong>Échanges avec le support</strong></td>
+                <td>Adresse e-mail de contact, contenu de votre message, informations techniques jointes volontairement.</td>
+                <td>Volontaire</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
         <p>
           VidTry ne collecte volontairement aucune donnée sensible au sens de l’article 9 du RGPD (origine raciale ou ethnique, opinions politiques, croyances religieuses, données de santé ou biométriques).
         </p>
@@ -497,13 +548,38 @@
         <p>
           Conformément à l’article 6 du RGPD, chaque traitement repose sur une base légale déterminée :
         </p>
-        <ul class="liste">
-          <li>Exécution des requêtes de traitement, de gestion et de téléchargement multimédia.<span class="note">Base légale : Exécution du contrat (service demandé)</span></li>
-          <li>Maintenance technique, diagnostic de pannes et amélioration de la fiabilité.<span class="note">Base légale : Intérêt légitime</span></li>
-          <li>Prévention des abus, détection des fraudes, limitation de charge et protection de l’infrastructure.<span class="note">Base légale : Intérêt légitime</span></li>
-          <li>Gestion des comptes utilisateurs et réponse aux demandes d’assistance.<span class="note">Base légale : Exécution du contrat / intérêt légitime</span></li>
-          <li>Respect d’obligations légales, réglementaires ou judiciaires applicables.<span class="note">Base légale : Obligation légale</span></li>
-        </ul>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Finalité</th>
+                <th>Base légale</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Exécution des requêtes de traitement, de gestion et de téléchargement multimédia.</td>
+                <td>Exécution du service demandé</td>
+              </tr>
+              <tr>
+                <td>Maintenance technique, diagnostic de pannes et amélioration de la fiabilité.</td>
+                <td>Intérêt légitime</td>
+              </tr>
+              <tr>
+                <td>Prévention des abus, détection des fraudes, limitation de charge et protection de l’infrastructure.</td>
+                <td>Intérêt légitime</td>
+              </tr>
+              <tr>
+                <td>Gestion des comptes utilisateurs et réponse aux demandes d’assistance.</td>
+                <td>Exécution du service / intérêt légitime</td>
+              </tr>
+              <tr>
+                <td>Respect d’obligations légales, réglementaires ou judiciaires applicables.</td>
+                <td>Obligation légale</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <section id="s5">
@@ -533,7 +609,7 @@
       <section id="s7">
         <h2><span class="sec-num">07</span>Transferts internationaux</h2>
         <p>
-          Certains prestataires techniques peuvent être situés hors de l’Espace économique européen (EEE). Lorsque de tels transferts interviennent, VidTry s’assure qu’ils sont encadrés par des garanties appropriées conformément aux articles 44 et suivants du RGPD (décision d’adéquation de la Commission européenne ou clauses contractuelles types). Vous pouvez demander des informations sur ces garanties et en obtenir une copie à l’adresse de contact.
+          Certains prestataires techniques peuvent être situés hors de l’Espace économique européen (EEE). Lorsque de tels transferts interviennent, VidTry s’assure qu’ils sont encadrés par des garanties appropriées conformément aux articles 44 et suivants du RGPD (décision d’adéquation de la Commission européenne ou clauses contractuelles types).
         </p>
       </section>
 
@@ -542,12 +618,34 @@
         <p>
           Les données sont conservées uniquement pendant la durée nécessaire aux finalités pour lesquelles elles sont traitées :
         </p>
-        <ul class="liste">
-          <li><span class="titre">Fichiers multimédias temporaires</span><span class="note">Durée maximale : Purge automatique immédiate ou sous quelques heures après traitement.</span></li>
-          <li><span class="titre">Journaux techniques et de sécurité</span><span class="note">Durée maximale : Jusqu’à 30 jours, sauf incident de sécurité ou obligation légale exigeant un délai supérieur.</span></li>
-          <li><span class="titre">Données de compte (si applicable)</span><span class="note">Durée maximale : Durée d’existence du compte, puis suppression dans un délai raisonnable après clôture.</span></li>
-          <li><span class="titre">Échanges avec le support</span><span class="note">Durée maximale : Jusqu’à 12 mois après la clôture de la demande.</span></li>
-        </ul>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Type de données</th>
+                <th>Durée de conservation maximale</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Fichiers multimédias temporaires</td>
+                <td>Purge automatique immédiate ou sous quelques heures après traitement.</td>
+              </tr>
+              <tr>
+                <td>Journaux techniques et de sécurité</td>
+                <td>Jusqu’à 30 jours, sauf incident de sécurité ou obligation légale exigeant un délai supérieur.</td>
+              </tr>
+              <tr>
+                <td>Données de compte (si applicable)</td>
+                <td>Durée d’existence du compte, puis suppression dans un délai raisonnable après clôture.</td>
+              </tr>
+              <tr>
+                <td>Échanges avec le support</td>
+                <td>Jusqu’à 12 mois après la clôture de la demande.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <section id="s9">
@@ -562,7 +660,7 @@
           <li>Surveillance des anomalies et mises à jour régulières des composants logiciels.</li>
         </ul>
         <p>
-          Aucun système informatique ne pouvant garantir un risque nul, nous vous invitons à nous signaler rapidement toute vulnérabilité ou anomalie suspecte à <a href="mailto:nelsonpataule11@gmail.com">nelsonpataule11@gmail.com</a>.
+          Aucun système informatique ne pouvant garantir un risque nul, nous vous invitons à nous signaler rapidement toute vulnérabilité ou anomalie suspecte à <a href="mailto:support@vidtry.app">support@vidtry.app</a>.
         </p>
       </section>
 
@@ -588,10 +686,9 @@
           <li><strong>Droit à la limitation :</strong> demander la suspension temporaire du traitement dans certaines circonstances.</li>
           <li><strong>Droit d’opposition :</strong> vous opposer, pour des raisons tenant à votre situation particulière, à un traitement fondé sur l’intérêt légitime.</li>
           <li><strong>Droit à la portabilité :</strong> recevoir les données que vous nous avez fournies dans un format structuré et lisible par machine, lorsque ce droit est applicable.</li>
-          <li><strong>Retrait du consentement :</strong> à tout moment, lorsqu’un traitement repose sur celui-ci, sans remettre en cause les traitements déjà effectués.</li>
         </ul>
         <p>
-          Pour exercer l’un de ces droits, envoyez votre demande à <a href="mailto:nelsonpataule11@gmail.com">nelsonpataule11@gmail.com</a>. Une réponse vous sera apportée dans un délai maximal d’un mois (prolongeable de deux mois si la demande est complexe ; vous en serez alors informé dans le premier mois).
+          Pour exercer l’un de ces droits, envoyez votre demande à <a href="mailto:support@vidtry.app">support@vidtry.app</a>. Une réponse vous sera apportée dans un délai maximal d’un mois (pouvant être prolongé en cas de demande complexe).
         </p>
         <p>
           Si vous estimez, après nous avoir contactés, que vos droits ne sont pas respectés, vous pouvez introduire une réclamation auprès de l’autorité de contrôle compétente dans votre pays (en France, la <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">CNIL</a>).
@@ -623,16 +720,12 @@
             <span class="contact-value">VidTry</span>
           </div>
           <div class="contact-row">
-            <span class="contact-label">Responsable</span>
-            <span class="contact-value">NPS.NELSON</span>
-          </div>
-          <div class="contact-row">
             <span class="contact-label">Adresse e-mail</span>
-            <span class="contact-value"><a href="mailto:nelsonpataule11@gmail.com">nelsonpataule11@gmail.com</a></span>
+            <span class="contact-value"><a href="mailto:support@vidtry.app">support@vidtry.app</a></span>
           </div>
           <div class="contact-row">
             <span class="contact-label">Délai de réponse</span>
-            <span class="contact-value">Un mois, prolongeable de deux mois si la demande est complexe</span>
+            <span class="contact-value">Sous 30 jours maximum</span>
           </div>
         </div>
       </section>
@@ -640,13 +733,10 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p class="footer-brand">VidTry</p>
-      <p>Édité par NPS.NELSON<br><a href="mailto:nelsonpataule11@gmail.com">nelsonpataule11@gmail.com</a></p>
-      <nav class="footer-nav" aria-label="Liens de bas de page"><a href="#sommaire">Sommaire</a><a href="#s11">Vos droits</a><a href="#s14">Contact</a><a href="#haut" class="back-top">Haut de page</a></nav>
-      <p class="copy">&copy; 2026 NPS.NELSON. Tous droits réservés.</p>
+    <div class="container footer-inner">
+      <span>&copy; 2026 VidTry. Tous droits réservés.</span>
+      <a href="#haut" class="back-top">Haut de page ↑</a>
     </div>
   </footer>
-  <script>document.querySelectorAll('.menu a, .menu button').forEach(e => e.addEventListener('click', () => e.closest('details').open = false));</script>
 </body>
 </html>
